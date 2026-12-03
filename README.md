@@ -1,8 +1,11 @@
-# Hi 👋, I'm Pramod Vitthal Madabhavi
+# Hi 👋, I'm Pramod Madabhavi
 
 ### Aspiring AI Engineering | AIML | Python Devloper
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pramodm776&label=Profile views&color=0e75b6&style=flat" alt="pramodm776" /> </p>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=pramodm776&label=Profile%20views&color=0e75b6&style=flat"
+       alt="Profile views" />
+</p>
 
 - 🔭 I'm currently working on **MERN stack Project**
 
