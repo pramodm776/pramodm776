@@ -21,7 +21,7 @@
 
 - ⚡ Fun fact **I enjoy solving problems, building projects, and learning something new every day! 💻**
 
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1F6FIJFi27v28UkMmN-yourImSzTpmD2H/view?usp=sharing]([https://drive.google.com/file/d/1stjnHyEnePp5l0IJCZpQhmBMWq7mKC_p/view?usp=sharing](https://drive.google.com/file/d/1F6FIJFi27v28UkMmN-yourImSzTpmD2H/view?usp=sharing))**
+- 📄 Know about my experiences **[https://drive.google.com/file/d/1F6FIJFi27v28UkMmN-yourImSzTpmD2H/view?usp=sharing](https://drive.google.com/file/d/1stjnHyEnePp5l0IJCZpQhmBMWq7mKC_p/view?usp=sharing](https://drive.google.com/file/d/1F6FIJFi27v28UkMmN-yourImSzTpmD2H/view?usp=sharing)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
